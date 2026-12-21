@@ -104,6 +104,14 @@
       "year": "2026",
       "status": "Sold",
       "featured": false
+    },
+    {
+      "title": "Reach Beyond",
+      "image": "images/Reach-Beyond.jpg",
+      "size": "36 x 60",
+      "medium": "Oil on acrylic",
+      "status": "Available",
+      "featured": false
     }
   ]
 }
